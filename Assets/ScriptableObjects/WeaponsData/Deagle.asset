@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: Deagle
+  m_EditorClassIdentifier: 
+  weaponName: Deagle
+  weaponType: 1
+  weaponElement: 0
+  buffType: 0
+  rarity: 1
+  damage: 15
+  fireRate: 1
+  range: 10
+  bulletname: Bullet
+  knockbackForce: 5
+  maxAmmo: 7
+  maxAmmoLevelmultiplier: 1
+  reloadTime: 0.8
+  basePrice: 15
+  weaponPrefab: {fileID: 8086885951589223020, guid: 58432bf9915d79e4881005e425ac07c2, type: 3}
+  shootSound: {fileID: 8300000, guid: bda5590fe419c4247b9d490615c0b516, type: 3}
+  weaponIcon: {fileID: 4020071270833264542, guid: ba241da20befce14c98917e0f8e5fc4e, type: 3}
+  startingIcon: {fileID: 8653339537675372725, guid: a4659d2a145f5ff44bbc962d59c118c4, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.01
+  pierceCount: 2
+  pierceFalloff: 0.3
+  visualName: 
+  sprite1: {fileID: 694328432305498080, guid: e456ee23284e59642a74d4fb9ca98b12, type: 3}
+  sprite2: {fileID: -3670324362830140035, guid: e456ee23284e59642a74d4fb9ca98b12, type: 3}
+  sprite3: {fileID: 10040144037554727, guid: e456ee23284e59642a74d4fb9ca98b12, type: 3}
+  sprite4: {fileID: -2917083038263681548, guid: e456ee23284e59642a74d4fb9ca98b12, type: 3}

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: RPG-7
+  m_EditorClassIdentifier: 
+  itemID: rpg7
+  itemName: RPG-7
+  description: 
+  basePrice: 10
+  itemType: 1
+  rarity: 1
+  prefabToGive: {fileID: 7916918522926996773, guid: a75dee932596803439c28d7354da5152, type: 3}
+  weaponData: {fileID: 11400000, guid: b98f80710af83974893e6dc5dba8d396, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 783536802596673138, guid: f46932e8b161365408a926804a7e2a7e, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0

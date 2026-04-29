@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: Pistol
+  m_EditorClassIdentifier: 
+  weaponName: Pistol
+  weaponType: 1
+  weaponElement: 0
+  buffType: 0
+  rarity: 0
+  damage: 5
+  fireRate: 1
+  range: 10
+  bulletname: Bullet
+  knockbackForce: 5
+  maxAmmo: 12
+  maxAmmoLevelmultiplier: 1
+  reloadTime: 1
+  basePrice: 12
+  weaponPrefab: {fileID: 4253680349139307533, guid: 98570e6f86b415846a70d034932c8373, type: 3}
+  shootSound: {fileID: 8300000, guid: 03ea803cc6ddc334ebbaac15996686de, type: 3}
+  weaponIcon: {fileID: 1756857655775372915, guid: ca12ae034a8b87f478c6b7bccedcc529, type: 3}
+  startingIcon: {fileID: 1242548072646232385, guid: c1658b85c69ba4c478b445c1dd97ad6c, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  sprite1: {fileID: -1848930768, guid: c605402385d648a4a93e693f515fabfd, type: 3}
+  sprite2: {fileID: 19379325, guid: c605402385d648a4a93e693f515fabfd, type: 3}
+  sprite3: {fileID: -1509115398419316669, guid: c605402385d648a4a93e693f515fabfd, type: 3}
+  sprite4: {fileID: 3092079565642316274, guid: c605402385d648a4a93e693f515fabfd, type: 3}

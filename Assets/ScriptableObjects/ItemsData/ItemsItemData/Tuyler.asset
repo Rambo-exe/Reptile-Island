@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Tuyler
+  m_EditorClassIdentifier: 
+  itemID: tuyler
+  itemName: Tuyler
+  hasDescriptionKey: 0
+  descriptionKey: 0
+  basePrice: 7
+  itemType: 0
+  rarity: 1
+  prefabToGive: {fileID: 4835129054305167969, guid: 574c611ae9e2119409ac9a90a3836255, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 1463804897152109506, guid: de958ba284875d247bd3a7f5441b8bd3, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 5
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: -2
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0
+  baseMaxHPBonus: 0

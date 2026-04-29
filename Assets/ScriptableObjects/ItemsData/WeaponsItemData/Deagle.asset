@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Deagle
+  m_EditorClassIdentifier: 
+  itemID: deagle
+  itemName: Deagle
+  description: 
+  basePrice: 10
+  itemType: 1
+  rarity: 1
+  prefabToGive: {fileID: 8086885951589223020, guid: 58432bf9915d79e4881005e425ac07c2, type: 3}
+  weaponData: {fileID: 11400000, guid: 05fda6225dc940d4aa2045f79d7c3d31, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 375730970620438590, guid: ddcf2f37fc3cb2b43bf0a1d9300e3598, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0

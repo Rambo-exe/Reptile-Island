@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: MX5
+  m_EditorClassIdentifier: 
+  weaponName: Mid Smg
+  weaponType: 1
+  weaponElement: 0
+  buffType: 0
+  rarity: 0
+  damage: 4
+  fireRate: 0.2
+  range: 8
+  bulletname: Bullet
+  knockbackForce: 0
+  maxAmmo: 45
+  maxAmmoLevelmultiplier: 2
+  reloadTime: 1
+  basePrice: 13
+  weaponPrefab: {fileID: 3507846111688296357, guid: c89c9af0c570b544692b6a870e5ca15c, type: 3}
+  shootSound: {fileID: 8300000, guid: 03ea803cc6ddc334ebbaac15996686de, type: 3}
+  weaponIcon: {fileID: 6291963477798340796, guid: 7cae1d61de0520f48a80f34b122bd001, type: 3}
+  startingIcon: {fileID: 6313688992128919331, guid: 4146ad830112d8f4b8f99c251173ef2e, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 1
+  pierceFalloff: 0.2
+  visualName: 
+  sprite1: {fileID: 2849144702097586646, guid: c07503a4e903f0643893d6ea55ac1f21, type: 3}
+  sprite2: {fileID: 240750726700619854, guid: c07503a4e903f0643893d6ea55ac1f21, type: 3}
+  sprite3: {fileID: -750436859960161526, guid: c07503a4e903f0643893d6ea55ac1f21, type: 3}
+  sprite4: {fileID: 7547246942428639089, guid: c07503a4e903f0643893d6ea55ac1f21, type: 3}

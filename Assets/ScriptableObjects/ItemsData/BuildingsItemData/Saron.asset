@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Saron
+  m_EditorClassIdentifier: 
+  itemID: saron
+  itemName: Saron
+  description: 
+  basePrice: 15
+  itemType: 2
+  rarity: 3
+  prefabToGive: {fileID: 5322844174742615000, guid: 14bc77cd9e2c0c948896b049faa029d3, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 11400000, guid: 9272b498a785df247ba58c15c7e7b4b1, type: 2}
+  uiCardPrefab: {fileID: 7635668694428033922, guid: f098d124589f63044b9dd02cabbd4de7, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0

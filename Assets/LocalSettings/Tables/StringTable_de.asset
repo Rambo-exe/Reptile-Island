@@ -1,0 +1,475 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StringTable_de
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: de
+  m_SharedData: {fileID: 11400000, guid: 65dec4740c3b62742aef671662d55796, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 70857695232
+    m_Localized: Falkenauge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 963262980096
+    m_Localized: Zigarre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1307917328384
+    m_Localized: Steroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1405556531200
+    m_Localized: Tag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5678000414720
+    m_Localized: SPIELEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6035233480704
+    m_Localized: EINSTELLUGEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10115779567616
+    m_Localized: Kraft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10371959267328
+    m_Localized: Angriffstempo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10919324327936
+    m_Localized: Reichweite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11071044886528
+    m_Localized: Kritisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633886290911232
+    m_Localized: Technik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634266634592256
+    m_Localized: Geschwindigkeit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634433014243328
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634629764849664
+    m_Localized: Rustung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634819590660096
+    m_Localized: Ausweichen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634980605796352
+    m_Localized: Base HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635146217889792
+    m_Localized: Lebensregeneration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635346302967808
+    m_Localized: Gluck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635516985974784
+    m_Localized: Aura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635604256858112
+    m_Localized: Feuer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635776378511360
+    m_Localized: Wasser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635910856286208
+    m_Localized: Erde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636044390342656
+    m_Localized: Holz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636258828328960
+    m_Localized: Elektrisch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38801456411877376
+    m_Localized: Schaden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38802175269445632
+    m_Localized: Feuerrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39820725887082496
+    m_Localized: Explosionsschaden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40261587771236352
+    m_Localized: Multiplikator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40272655981649920
+    m_Localized: Lebensraub
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40964698366189568
+    m_Localized: Multiplikator chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972126419853312
+    m_Localized: Deutsch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41032409943285760
+    m_Localized: BEENDEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44838454599786496
+    m_Localized: Zum Freischalten 50 Gegner toten
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51670443977371648
+    m_Localized: Muntion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52845890417893376
+    m_Localized: Heilung
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52846061755211776
+    m_Localized: Abprallanzahl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52847062591643648
+    m_Localized: Abprallreichweite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53908859574722560
+    m_Localized: Geschosse springen auf nahe Gegner uber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58604565044568064
+    m_Localized: ERFOLGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60426999532003328
+    m_Localized: Stufe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427167778119680
+    m_Localized: St.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427558624337920
+    m_Localized: Uberlebte tage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60428783763759104
+    m_Localized: Neue Erfolge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60429914191601664
+    m_Localized: SPIEL VORBEI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60430788494270464
+    m_Localized: Angriff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431473684160512
+    m_Localized: Gesundheit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431707013292032
+    m_Localized: Elemente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60432881116422144
+    m_Localized: Hauptmenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60434711003176960
+    m_Localized: Krafttotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435140931919872
+    m_Localized: Goldtotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435488014770176
+    m_Localized: Blut-Totem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60437706499596288
+    m_Localized: Blitz-Totem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60438977705058304
+    m_Localized: Bo-Stab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440190525808640
+    m_Localized: Bogen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440489906839552
+    m_Localized: Kanonen-Turm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441519184846848
+    m_Localized: Bots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441777918877696
+    m_Localized: Deagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441925793259520
+    m_Localized: Erdstab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442466816532480
+    m_Localized: Titanen-Handschuh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442801001897984
+    m_Localized: Blitzstab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60443974501048320
+    m_Localized: HVA-01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60444665974005760
+    m_Localized: Flammenwerfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445025862066176
+    m_Localized: Gletscherwerfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445751308886016
+    m_Localized: Hollenfeuer-Kanone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446400201269248
+    m_Localized: Gletscherkanone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446650609606656
+    m_Localized: Feuerstab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60447058262401024
+    m_Localized: Heiltrank
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448191173271552
+    m_Localized: Heilstab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448890611212288
+    m_Localized: Steinherz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449419101904896
+    m_Localized: Amulett der Geschwindigkeit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449915883659264
+    m_Localized: Kalasnikov
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450151494492160
+    m_Localized: Karo Ass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450577040187392
+    m_Localized: Helm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453802321551360
+    m_Localized: M4A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453928662376448
+    m_Localized: M60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454211203276800
+    m_Localized: MP5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454408830492672
+    m_Localized: Pistole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454658198642688
+    m_Localized: Nunchaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455078761504768
+    m_Localized: RPG-7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455338086932480
+    m_Localized: Schleuder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455557985902592
+    m_Localized: Saron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455879185702912
+    m_Localized: Schrotflinte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456169356042240
+    m_Localized: Scharfschutze
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456576635543552
+    m_Localized: Schwert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456928374071296
+    m_Localized: Tesla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60457187338788864
+    m_Localized: Der Ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458157779099648
+    m_Localized: Tommy Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458274212978688
+    m_Localized: Uzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458587133222912
+    m_Localized: Water Staff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459198591442944
+    m_Localized: Ast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459421191544832
+    m_Localized: Holzstab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459878475538432
+    m_Localized: Klee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60461138410905600
+    m_Localized: Delfin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60462376875630592
+    m_Localized: Strahlenbrecher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64360499373056000
+    m_Localized: Bombe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361214308950016
+    m_Localized: Drachenbarren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361803889680384
+    m_Localized: Hut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363329370628096
+    m_Localized: Orb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363733412126720
+    m_Localized: Pilz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364210518401024
+    m_Localized: Stammesmaske
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365033218547712
+    m_Localized: Kompass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365955504054272
+    m_Localized: Purpurhorn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366444991913984
+    m_Localized: Dunkler Ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366797317644288
+    m_Localized: Eisring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367275933868032
+    m_Localized: Umhang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367626200195072
+    m_Localized: Pokerchip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368145002045440
+    m_Localized: Federn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368739490111488
+    m_Localized: "W\xFCrfel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369412189364224
+    m_Localized: Zahnhalskette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369943301496832
+    m_Localized: Ostern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64370398194737152
+    m_Localized: Stammeshalskette
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65094076628901888
+    m_Localized: Basis-HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65101286578757632
+    m_Localized: Blasrohr
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: FireRiffle
+  m_EditorClassIdentifier: 
+  weaponName: FireRiffle
+  weaponType: 4
+  weaponElement: 1
+  buffType: 0
+  rarity: 2
+  damage: 20
+  fireRate: 1.4
+  range: 8
+  bulletname: FireBall
+  knockbackForce: 1
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0
+  basePrice: 0
+  weaponPrefab: {fileID: 4005050914567488286, guid: b166c30488e418f4a9f10e6b2ba2b1f3, type: 3}
+  shootSound: {fileID: 8300000, guid: d95fce3739386d14f98262b9b901d0c3, type: 3}
+  weaponIcon: {fileID: 7190997626831877570, guid: 42ec75d820f3378429b2efd2b47f8362, type: 3}
+  startingIcon: {fileID: 4766580013976189528, guid: 0648a18816f78944682ae45e95799126, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.03
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  sprite1: {fileID: -975688208, guid: b38619477e0c73e4a97286c53f6b71da, type: 3}
+  sprite2: {fileID: -1543103196, guid: b38619477e0c73e4a97286c53f6b71da, type: 3}
+  sprite3: {fileID: -742465446, guid: b38619477e0c73e4a97286c53f6b71da, type: 3}
+  sprite4: {fileID: 2072530964, guid: b38619477e0c73e4a97286c53f6b71da, type: 3}

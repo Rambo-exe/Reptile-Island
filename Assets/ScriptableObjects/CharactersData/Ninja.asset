@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bd6873cb5a98f47b50eb160c03f067, type: 3}
+  m_Name: Ninja
+  m_EditorClassIdentifier: 
+  characterName: Ninja
+  characterIcon: {fileID: 8998055153497831412, guid: fa266745c00ed0a4a8fa1ba5c25c9fb0, type: 3}
+  characterPrefab: {fileID: 4612410129401109234, guid: a43673fb64dd3a746a3ba355a25ddaaf, type: 3}
+  animatorController: {fileID: 9100000, guid: 7a66a677ffd3d5940a117e09d66fecb6, type: 2}
+  aura: 0
+  attackSpeed: 0
+  damage: 0
+  critChance: 40
+  moveSpeed: 15
+  maxHealth: 30
+  recovery: 5
+  range: 50
+  chance: 0
+  armor: 0
+  dodge: 0
+  engine: 0
+  fire: 0
+  water: 0
+  earth: 0
+  wood: 0
+  electric: 0
+  explosion: 0
+  baseHP: 30
+  walkSFX: {fileID: 8300000, guid: c56ac0b1b027717408bf9a26b68b0081, type: 3}
+  takeHitSFX: {fileID: 8300000, guid: 54c7438095cf56549afb4daf93301b6d, type: 3}
+  deathSFX: {fileID: 0}
+  allowedWeaponTypes: 0000000001000000020000000300000004000000
+  startingWeapons:
+  - {fileID: 11400000, guid: 506dd024ffd68ad489e1eb1991388456, type: 2}
+  - {fileID: 11400000, guid: 8a5cd60a86cdf49478ab127589cf8915, type: 2}
+  - {fileID: 11400000, guid: 32c92aba8b164604791e53bcf03da184, type: 2}

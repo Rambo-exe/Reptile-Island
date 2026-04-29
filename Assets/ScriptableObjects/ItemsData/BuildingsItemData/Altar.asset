@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Altar
+  m_EditorClassIdentifier: 
+  itemID: altar
+  itemName: Altar
+  description: 
+  basePrice: 15
+  itemType: 2
+  rarity: 2
+  prefabToGive: {fileID: 3305319199947964770, guid: fc5c30b6529669d4e80315e61651b232, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 11400000, guid: 652ec5960d61ac948af7547e55f243c0, type: 2}
+  uiCardPrefab: {fileID: 3634200896802288046, guid: 05d460add36583b4e9ea8be8013597c2, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0

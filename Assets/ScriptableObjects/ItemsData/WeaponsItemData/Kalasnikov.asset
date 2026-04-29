@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Kalasnikov
+  m_EditorClassIdentifier: 
+  itemID: kalasnikov
+  itemName: Kalasnikov
+  description: 
+  basePrice: 10
+  itemType: 1
+  rarity: 1
+  prefabToGive: {fileID: 8723138364788747536, guid: 077f63284354f3b429a4bc2a028065ed, type: 3}
+  weaponData: {fileID: 11400000, guid: fd2ee3e5c85df6c49aadc04a270d9878, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 2469800324952786584, guid: 8fe69f61bf77ced4ca3027c585c39a85, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0

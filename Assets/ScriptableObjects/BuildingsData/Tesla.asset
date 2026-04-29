@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922a5c85212a99042ae724e20c789cc2, type: 3}
+  m_Name: Tesla
+  m_EditorClassIdentifier: 
+  displayName: Electric Tower
+  icon: {fileID: 0}
+  prefab: {fileID: 7540790547474575858, guid: 6f064649e6ca88c4b8ddee699d56b445, type: 3}
+  uiDisplayPrefab: {fileID: 1791876679109772291, guid: 14d4a513d7e988843b91d038b8754f31, type: 3}
+  basePrice: 25
+  element: 4
+  buffType: 0
+  buildingType: 0
+  rarity: 2
+  description: 
+  bulletname: 
+  baseHealth: 150
+  damage: 2
+  attackRange: 10
+  fireRate: 0.2
+  knockbackForce: 0
+  range: 10
+  pierceCount: 0
+  pierceFalloff: 0
+  soulCharge: 0
+  healthRegen: 0
+  attackBuff: 0
+  speedBuff: 0
+  fireRateBuff: 0
+  healtStealBuff: 0
+  coinDoubleVal: 0
+  coinDoubleChance: 0
+  healthMultiplier: 20
+  damageMultiplier: 0.5
+  attackRangeMultiplier: 0.5
+  fireRateMultiplier: 0.01
+  knockbackForceMultiplier: 0
+  rangeMultiplier: 0.5
+  shootSound: 

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: TommyGun
+  m_EditorClassIdentifier: 
+  itemID: tommy_gun
+  itemName: Tommy Gun
+  description: 
+  basePrice: 15
+  itemType: 1
+  rarity: 3
+  prefabToGive: {fileID: 407035719438110052, guid: 50e8b631443def54c99c1466d497eda7, type: 3}
+  weaponData: {fileID: 11400000, guid: a8f1039fef811dd4aaab33f888f312d5, type: 2}
+  uiCardPrefab: {fileID: 5782078187866181661, guid: 9dc0296feb1a3c344bf54005b5ef508b, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0

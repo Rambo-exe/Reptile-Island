@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: ElectricStaff
+  m_EditorClassIdentifier: 
+  weaponName: ElectricStaff
+  hasDescriptionKey: 0
+  destcriptionKey: 0
+  weaponType: 1
+  weaponElement: 4
+  buffType: 0
+  rarity: 1
+  damage: 8
+  fireRate: 0.7
+  range: 6
+  bulletname: ElektrikBullet
+  knockbackForce: 0
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 10
+  reloadTime: 0.7
+  basePrice: 0
+  weaponPrefab: {fileID: 2589069044001137629, guid: 743e29efffd7c0f4f8fa1ecced5605e2, type: 3}
+  shootSound: {fileID: 0}
+  weaponIcon: {fileID: 7259180335937742820, guid: b581e7fa87b52464d8beef2c7c35f47e, type: 3}
+  startingIcon: {fileID: 2181334180063587298, guid: 41e18353815deea498daae6e39eca64b, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  bounceCount: 3
+  bounceRange: 5
+  healAmount: 0
+  sprite1: {fileID: -513400243063510554, guid: d4185d952a10a154eb4e35847c60a547, type: 3}
+  sprite2: {fileID: -513400243063510554, guid: d4185d952a10a154eb4e35847c60a547, type: 3}
+  sprite3: {fileID: -513400243063510554, guid: d4185d952a10a154eb4e35847c60a547, type: 3}
+  sprite4: {fileID: -513400243063510554, guid: d4185d952a10a154eb4e35847c60a547, type: 3}

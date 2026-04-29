@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3679832003143778951
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6699923934358176043}
+  - component: {fileID: 2970762102697607230}
+  m_Layer: 0
+  m_Name: WeaponTooltipManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6699923934358176043
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3679832003143778951}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1385.2231, y: 818.61664, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2970762102697607230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3679832003143778951}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dec45fcebf5f2f04394f57fb4cbb4d12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootCanvas: {fileID: 0}
+  panel: {fileID: 0}
+  panelCg: {fileID: 0}
+  titleText: {fileID: 0}
+  levelText: {fileID: 0}
+  statsText: {fileID: 0}
+  priceText: {fileID: 0}
+  sellButton: {fileID: 0}
+  buffText: {fileID: 0}
+  sellText: {fileID: 0}
+  PanelColor1: {r: 0.4117647, g: 0.4117647, b: 0.4117647, a: 1}
+  PanelColor2: {r: 0, g: 0.5176471, b: 0.4862745, a: 1}
+  panelcolor3: {r: 0.6784314, g: 0, b: 0.101960786, a: 1}
+  panelcolor4: {r: 0.7137255, g: 0.70980394, b: 0, a: 1}
+  lvl5: {r: 0, g: 0.5176471, b: 0.4862745, a: 1}
+  lvl10: {r: 0.6784314, g: 0, b: 0.101960786, a: 1}
+  lvl15: {r: 0.7137255, g: 0.70980394, b: 0, a: 1}
+  rarityImage: {fileID: 0}
+  woodColor: {r: 0.62352943, g: 0.27450982, b: 0, a: 1}
+  earthColor: {r: 0.6509804, g: 0.47058824, b: 0.18039216, a: 1}
+  fireColor: {r: 0.7647059, g: 0.105882354, b: 0.10980392, a: 1}
+  waterColor: {r: 0.17254902, g: 0.5529412, b: 0.7137255, a: 1}
+  electricColor: {r: 0.54509807, g: 0.87058824, b: 0.85490197, a: 1}
+  elementText: {fileID: 0}
+  elementImage: {fileID: 0}
+  LevelBackground: {fileID: 0}
+  offset: {x: 0.5, y: 0.5}
+  showDelay: 0
+  hideGrace: 0.1

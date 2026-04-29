@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Steroid
+  m_EditorClassIdentifier: 
+  itemID: steroid
+  itemName: Steroid
+  description: '+5 Power
+
+    -2 Max Health'
+  basePrice: 5
+  itemType: 0
+  rarity: 0
+  prefabToGive: {fileID: 1700161446160648848, guid: 8649645a712717f4b943de5f34d92214, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 2855652370106479818, guid: 3a356985fc9d47742b4703ba5ae28e6b, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 1
+  requiredAchievementId: day_3
+  damageBonus: 5
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: -2
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0

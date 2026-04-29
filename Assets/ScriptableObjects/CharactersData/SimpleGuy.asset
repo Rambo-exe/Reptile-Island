@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bd6873cb5a98f47b50eb160c03f067, type: 3}
+  m_Name: SimpleGuy
+  m_EditorClassIdentifier: 
+  characterName: Simple Guy
+  characterIcon: {fileID: -7803039534822703009, guid: b2a39aace4bb926448566060c37b4889, type: 3}
+  characterPrefab: {fileID: 3504153430915953415, guid: 119c76795fcb8b648bc6ed1f59b4d4c9, type: 3}
+  animatorController: {fileID: 9100000, guid: ab674e6ae70c6a84a958a68f69a86132, type: 2}
+  aura: 0
+  attackSpeed: 0
+  damage: 0
+  critChance: 0
+  moveSpeed: 0
+  maxHealth: 10
+  recovery: 0
+  range: 0
+  chance: 0
+  armor: 0
+  dodge: 0
+  engine: 0
+  fire: 0
+  water: 0
+  earth: 0
+  wood: 0
+  electric: 0
+  explosion: 0
+  baseHP: 30
+  walkSFX: {fileID: 8300000, guid: c56ac0b1b027717408bf9a26b68b0081, type: 3}
+  takeHitSFX: {fileID: 8300000, guid: 54c7438095cf56549afb4daf93301b6d, type: 3}
+  deathSFX: {fileID: 0}
+  allowedWeaponTypes: 0000000001000000020000000300000004000000
+  startingWeapons:
+  - {fileID: 11400000, guid: bca71c51db5e30741b72874ffded8b3c, type: 2}
+  - {fileID: 11400000, guid: 05f460406c0fae248a00762cfb9c8272, type: 2}
+  - {fileID: 11400000, guid: 05fda6225dc940d4aa2045f79d7c3d31, type: 2}
+  - {fileID: 11400000, guid: cef004fe51910e54bac6e75e4576e7db, type: 2}
+  - {fileID: 11400000, guid: 9696a3f9a108d5c4c9d8831e1ae88d3d, type: 2}
+  - {fileID: 11400000, guid: ce842dc70e30faf4099a436a7958033b, type: 2}
+  - {fileID: 11400000, guid: 14319751d214eb5479d9e3d12c5d5654, type: 2}
+  - {fileID: 11400000, guid: f9629cd0d5b5a464d9808d2da418d1ec, type: 2}
+  - {fileID: 11400000, guid: d4fd52dda16539b499493c0c8e1e6535, type: 2}
+  - {fileID: 11400000, guid: 1c84e86dd1e28a74294ddae1a6003bd4, type: 2}

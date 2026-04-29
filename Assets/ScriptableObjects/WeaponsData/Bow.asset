@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: 
+  weaponName: Bow
+  weaponType: 1
+  weaponElement: 3
+  buffType: 0
+  rarity: 1
+  damage: 10
+  fireRate: 1
+  range: 15
+  bulletname: BowOk
+  knockbackForce: 1
+  maxAmmo: 100
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0
+  basePrice: 0
+  weaponPrefab: {fileID: 3771602836396006686, guid: 6269a7f61d3c5c44cb2a8a814889d119, type: 3}
+  shootSound: {fileID: 0}
+  weaponIcon: {fileID: 8590538103978346948, guid: ad83c2426a30d134cb18e56675b27053, type: 3}
+  startingIcon: {fileID: 347208755232819920, guid: ffe7683a7a11bb849927e31617f4cbee, type: 3}
+  levelDamageMultipler: 1.5
+  levelFireRateMultipler: 0.05
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: BowVisual
+  sprite1: {fileID: -8365552679817096446, guid: 854cf47ca6c81334895a9999c2259a42, type: 3}
+  sprite2: {fileID: -8365552679817096446, guid: 854cf47ca6c81334895a9999c2259a42, type: 3}
+  sprite3: {fileID: -8365552679817096446, guid: 854cf47ca6c81334895a9999c2259a42, type: 3}
+  sprite4: {fileID: -8365552679817096446, guid: 854cf47ca6c81334895a9999c2259a42, type: 3}

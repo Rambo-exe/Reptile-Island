@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: TommyGun
+  m_EditorClassIdentifier: 
+  weaponName: TommyGun
+  weaponType: 1
+  weaponElement: 0
+  buffType: 0
+  rarity: 3
+  damage: 5
+  fireRate: 0.28
+  range: 9
+  bulletname: Bullet
+  knockbackForce: 1
+  maxAmmo: 50
+  maxAmmoLevelmultiplier: 3
+  reloadTime: 1.5
+  basePrice: 15
+  weaponPrefab: {fileID: 407035719438110052, guid: 50e8b631443def54c99c1466d497eda7, type: 3}
+  shootSound: {fileID: 8300000, guid: 03ea803cc6ddc334ebbaac15996686de, type: 3}
+  weaponIcon: {fileID: 301042640956319202, guid: 48e512c03db2d7a458824e14c289c684, type: 3}
+  startingIcon: {fileID: 6135039606519061279, guid: df9d9de0298754e4f8ba508ee31c3515, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 5
+  pierceFalloff: 0.15
+  visualName: 
+  sprite1: {fileID: -6574109510778427196, guid: 4d5d4150cfb5bc24b86d418616420237, type: 3}
+  sprite2: {fileID: 2513078561773978074, guid: 4d5d4150cfb5bc24b86d418616420237, type: 3}
+  sprite3: {fileID: 5437916217413328338, guid: 4d5d4150cfb5bc24b86d418616420237, type: 3}
+  sprite4: {fileID: 4777110103713938937, guid: 4d5d4150cfb5bc24b86d418616420237, type: 3}

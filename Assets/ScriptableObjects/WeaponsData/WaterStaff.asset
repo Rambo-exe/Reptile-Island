@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: WaterStaff
+  m_EditorClassIdentifier: 
+  weaponName: Water Staff
+  hasDescriptionKey: 0
+  destcriptionKey: 0
+  weaponType: 1
+  weaponElement: 2
+  buffType: 0
+  rarity: 1
+  damage: 6
+  fireRate: 0.9
+  range: 7
+  bulletname: WaterBullet
+  knockbackForce: 0
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0.9
+  basePrice: 0
+  weaponPrefab: {fileID: 325074654627564973, guid: d9c3b59ce617dab47b40a9fca58f3649, type: 3}
+  shootSound: {fileID: 0}
+  weaponIcon: {fileID: 3684686159064464630, guid: fdf41bb276615f94aab8523bf2affd97, type: 3}
+  startingIcon: {fileID: 1967655250220663435, guid: 0ffe9e1365bf8f14c95bb3d51e22f534, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  bounceCount: 0
+  bounceRange: 0
+  healAmount: 0
+  sprite1: {fileID: 2308267273121883947, guid: f760ac23e5a307245ad4e4fa523b36c8, type: 3}
+  sprite2: {fileID: 2308267273121883947, guid: f760ac23e5a307245ad4e4fa523b36c8, type: 3}
+  sprite3: {fileID: 2308267273121883947, guid: f760ac23e5a307245ad4e4fa523b36c8, type: 3}
+  sprite4: {fileID: 2308267273121883947, guid: f760ac23e5a307245ad4e4fa523b36c8, type: 3}

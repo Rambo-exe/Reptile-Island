@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: Sniper
+  m_EditorClassIdentifier: 
+  weaponName: Sniper
+  weaponType: 1
+  weaponElement: 0
+  buffType: 2
+  rarity: 1
+  damage: 12
+  fireRate: 1.5
+  range: 12
+  bulletname: Bullet
+  knockbackForce: 5
+  maxAmmo: 10
+  maxAmmoLevelmultiplier: 1
+  reloadTime: 2
+  basePrice: 10
+  weaponPrefab: {fileID: 4947010569830622222, guid: 8cb8589cf32d9804a95d397354cfdb65, type: 3}
+  shootSound: {fileID: 8300000, guid: 03ea803cc6ddc334ebbaac15996686de, type: 3}
+  weaponIcon: {fileID: 1136170222375816209, guid: 887a5230e4a10764a90a456dbb178126, type: 3}
+  startingIcon: {fileID: 8568825231963692969, guid: 03a9b565c4c9f6e4b8637b0c06eb72e0, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.02
+  pierceCount: 100
+  pierceFalloff: 0
+  visualName: 
+  sprite1: {fileID: 6264821508820345719, guid: 0bdb5360be0062e47b5ae2d4c3ffc185, type: 3}
+  sprite2: {fileID: -5135166934338389087, guid: 0bdb5360be0062e47b5ae2d4c3ffc185, type: 3}
+  sprite3: {fileID: 376968129, guid: 0bdb5360be0062e47b5ae2d4c3ffc185, type: 3}
+  sprite4: {fileID: 1287827591, guid: 0bdb5360be0062e47b5ae2d4c3ffc185, type: 3}

@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Base
+  - Collectible
+  - FirePoint
+  - BuffCircle
+  - Weapon
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Base
+  - Water
+  - UI
+  - Player
+  - Bullet
+  - Enemy
+  - Background
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 446145669
+    locked: 0
+  - name: New Layer 2
+    uniqueID: 3098926201
+    locked: 0
+  - name: New Layer 3
+    uniqueID: 3969469661
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 1399368145
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: CoinTotem
+  m_EditorClassIdentifier: 
+  itemID: cointotem
+  itemName: CoinTotem
+  description: 
+  basePrice: 17
+  itemType: 2
+  rarity: 2
+  prefabToGive: {fileID: 2842346409710400036, guid: 644fe391f2de4284c9ebe3d08186b1b4, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 11400000, guid: 4135c9fb7b612dc499bda4734a071ebc, type: 2}
+  uiCardPrefab: {fileID: 482800814656982468, guid: 6a7024370a9e4094f87e4be11c4a1235, type: 3}
+  isLimited: 1
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0

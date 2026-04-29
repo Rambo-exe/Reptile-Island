@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Mx5
+  m_EditorClassIdentifier: 
+  itemID: mx5
+  itemName: Mx5
+  description: 
+  basePrice: 8
+  itemType: 1
+  rarity: 0
+  prefabToGive: {fileID: 3507846111688296357, guid: c89c9af0c570b544692b6a870e5ca15c, type: 3}
+  weaponData: {fileID: 11400000, guid: c4879f480d575324895b18fb66e9b3f0, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 4845597451180701793, guid: 2dfdf829a0966f84e990644a45535d0d, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0

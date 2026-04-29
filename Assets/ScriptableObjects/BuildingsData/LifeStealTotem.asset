@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922a5c85212a99042ae724e20c789cc2, type: 3}
+  m_Name: LifeStealTotem
+  m_EditorClassIdentifier: 
+  displayName: LifeStealTotem
+  icon: {fileID: 0}
+  prefab: {fileID: 8148367997139544745, guid: bc590ee311b4a4e48ae09642c01c26c4, type: 3}
+  uiDisplayPrefab: {fileID: 8763851919727870824, guid: 5d2796c11bb8b954599066eee97a2fa7, type: 3}
+  basePrice: 0
+  element: 0
+  buffType: 0
+  buildingType: 1
+  rarity: 1
+  description: 
+  bulletname: 
+  baseHealth: 120
+  damage: 0
+  attackRange: 0
+  fireRate: 0
+  knockbackForce: 0
+  range: 0
+  pierceCount: 0
+  pierceFalloff: 0
+  soulCharge: 0
+  healthRegen: 0
+  attackBuff: 0
+  speedBuff: 0
+  fireRateBuff: 0
+  healtStealBuff: 5
+  coinDoubleVal: 0
+  coinDoubleChance: 0
+  healthMultiplier: 10
+  damageMultiplier: 0
+  attackRangeMultiplier: 0
+  fireRateMultiplier: 0
+  knockbackForceMultiplier: 0
+  rangeMultiplier: 0
+  shootSound: 

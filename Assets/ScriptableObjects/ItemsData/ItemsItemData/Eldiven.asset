@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Eldiven
+  m_EditorClassIdentifier: 
+  itemID: eldiven
+  itemName: Eldiven
+  hasDescriptionKey: 0
+  descriptionKey: 0
+  basePrice: 10
+  itemType: 0
+  rarity: 2
+  prefabToGive: {fileID: 8390707778010520371, guid: 1f1e384d3c0dd1f49a39e366c9fcab76, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 6506999165140404741, guid: 9e936c40293f8f14ca32fc41d9b57a18, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 8
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: -4
+  engineBonus: 4
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0
+  baseMaxHPBonus: 0

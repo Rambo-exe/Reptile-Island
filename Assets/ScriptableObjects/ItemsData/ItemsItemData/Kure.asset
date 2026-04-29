@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Kure
+  m_EditorClassIdentifier: 
+  itemID: kure
+  itemName: Kure
+  hasDescriptionKey: 0
+  descriptionKey: 0
+  basePrice: 5
+  itemType: 0
+  rarity: 0
+  prefabToGive: {fileID: 403436477467782370, guid: c8fb51025546dbe4f94bf6a1513c0199, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 4858515245300317639, guid: ab6e06c0af6e6314498335f19a4c3004, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: -2
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 4
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0
+  baseMaxHPBonus: 0

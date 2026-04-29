@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Sniper
+  m_EditorClassIdentifier: 
+  itemID: sniper
+  itemName: Sniper
+  description: 
+  basePrice: 10
+  itemType: 1
+  rarity: 1
+  prefabToGive: {fileID: 4947010569830622222, guid: 8cb8589cf32d9804a95d397354cfdb65, type: 3}
+  weaponData: {fileID: 11400000, guid: 4f33e69d6b3de95428c32d8a8593f301, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 6104548555008225374, guid: 550b0ea9315641c428856a6f751242f4, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0

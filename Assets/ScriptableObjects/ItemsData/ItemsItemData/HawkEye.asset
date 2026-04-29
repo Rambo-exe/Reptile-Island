@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: HawkEye
+  m_EditorClassIdentifier: 
+  itemID: hawk_eye
+  itemName: Hawk Eye
+  hasDescriptionKey: 0
+  descriptionKey: 0
+  basePrice: 7
+  itemType: 0
+  rarity: 1
+  prefabToGive: {fileID: 4887558940742112825, guid: 263356aa9239447469073ef6d22fefb5, type: 3}
+  weaponData: {fileID: 0}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 4174151316896718044, guid: e3c8143fdce26f14f85985c8ce8cb3d1, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 20
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0
+  baseMaxHPBonus: 0

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: M60
+  m_EditorClassIdentifier: 
+  itemID: m60
+  itemName: M60
+  description: 
+  basePrice: 12
+  itemType: 1
+  rarity: 2
+  prefabToGive: {fileID: 2275233129099565577, guid: 41f992057f36c0249a1ad79f130d5b65, type: 3}
+  weaponData: {fileID: 11400000, guid: 6e0308fcf7dec4143b115bdf72173802, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 3745609037143562688, guid: aaaafa32df700214b891fae35054b377, type: 3}
+  isLimited: 0
+  maxStack: 1
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0
+  explosionBonus: 0

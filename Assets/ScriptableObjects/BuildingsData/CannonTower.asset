@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922a5c85212a99042ae724e20c789cc2, type: 3}
+  m_Name: CannonTower
+  m_EditorClassIdentifier: 
+  displayName: Cannon Tower
+  icon: {fileID: 0}
+  prefab: {fileID: 4385941181226155421, guid: d6ccf1702458a974d9bda7865ab18972, type: 3}
+  uiDisplayPrefab: {fileID: 1582589561418430263, guid: cf654c531f3462f49919a3f015e9d752, type: 3}
+  basePrice: 0
+  element: 0
+  buffType: 0
+  buildingType: 0
+  rarity: 0
+  description: 
+  bulletname: CannonBullet
+  baseHealth: 100
+  damage: 7
+  attackRange: 15
+  fireRate: 0.7
+  knockbackForce: 10
+  range: 15
+  pierceCount: 0
+  pierceFalloff: 0
+  soulCharge: 0
+  healthRegen: 0
+  attackBuff: 0
+  speedBuff: 0
+  fireRateBuff: 0
+  healtStealBuff: 0
+  coinDoubleVal: 0
+  coinDoubleChance: 0
+  healthMultiplier: 15
+  damageMultiplier: 2
+  attackRangeMultiplier: 0.4
+  fireRateMultiplier: 0.01
+  knockbackForceMultiplier: 0
+  rangeMultiplier: 0.4
+  shootSound: 

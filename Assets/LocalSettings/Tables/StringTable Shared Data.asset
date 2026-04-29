@@ -1,0 +1,484 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: StringTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: StringTable
+  m_TableCollectionNameGuidString: 65dec4740c3b62742aef671662d55796
+  m_Entries:
+  - m_Id: 70857695232
+    m_Key: hawkeye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 963262980096
+    m_Key: puro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1307917328384
+    m_Key: steroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1405556531200
+    m_Key: day
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5678000414720
+    m_Key: play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6035233480704
+    m_Key: settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10115779567616
+    m_Key: power
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10371959267328
+    m_Key: attackspeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10919324327936
+    m_Key: range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11071044886528
+    m_Key: critchance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633886290911232
+    m_Key: engineering
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634266634592256
+    m_Key: speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634433014243328
+    m_Key: maxhealth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634629764849664
+    m_Key: armor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634819590660096
+    m_Key: dodge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634980605796352
+    m_Key: basehealth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635146217889792
+    m_Key: healthrecovery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635346302967808
+    m_Key: chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635516985974784
+    m_Key: aura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635604256858112
+    m_Key: fire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635776378511360
+    m_Key: water
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635910856286208
+    m_Key: earth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636044390342656
+    m_Key: wood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636258828328960
+    m_Key: electric
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38801456411877376
+    m_Key: damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38802175269445632
+    m_Key: firerate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39820725887082496
+    m_Key: explosiondamage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40261587771236352
+    m_Key: multiplier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40272655981649920
+    m_Key: lifesteal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40964698366189568
+    m_Key: multiplierchance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972126419853312
+    m_Key: languages
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41032409943285760
+    m_Key: quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44838454599786496
+    m_Key: steroidAchievement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51670443977371648
+    m_Key: ammo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52845890417893376
+    m_Key: heal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52846061755211776
+    m_Key: bouncecount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52847062591643648
+    m_Key: bouncerange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53908859574722560
+    m_Key: bounceWeapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58604565044568064
+    m_Key: achievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60426999532003328
+    m_Key: level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427167778119680
+    m_Key: lv
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427558624337920
+    m_Key: dayssurvived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60428783763759104
+    m_Key: newAchievements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60429914191601664
+    m_Key: gameOver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60430788494270464
+    m_Key: attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431473684160512
+    m_Key: health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431707013292032
+    m_Key: elements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60432881116422144
+    m_Key: mainMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60434711003176960
+    m_Key: powerTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435140931919872
+    m_Key: goldTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435488014770176
+    m_Key: bloodTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60437706499596288
+    m_Key: lightningTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60438977705058304
+    m_Key: boStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440190525808640
+    m_Key: bow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440489906839552
+    m_Key: cannonTower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441519184846848
+    m_Key: bots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441777918877696
+    m_Key: deagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441925793259520
+    m_Key: earthStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442466816532480
+    m_Key: titanGauntlet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442801001897984
+    m_Key: electricStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60443974501048320
+    m_Key: electricWeapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60444665974005760
+    m_Key: fireGun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445025862066176
+    m_Key: frostGun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445751308886016
+    m_Key: fireCannon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446400201269248
+    m_Key: frostCannon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446650609606656
+    m_Key: fireStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60447058262401024
+    m_Key: healthPotion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448191173271552
+    m_Key: healthStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448890611212288
+    m_Key: stoneheart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449419101904896
+    m_Key: amuletofSpeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449915883659264
+    m_Key: kalasnikov
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450151494492160
+    m_Key: karoAs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450577040187392
+    m_Key: helmet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453802321551360
+    m_Key: m4a1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453928662376448
+    m_Key: m60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454211203276800
+    m_Key: mp5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454408830492672
+    m_Key: pistol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454658198642688
+    m_Key: nunchaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455078761504768
+    m_Key: rpg-7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455338086932480
+    m_Key: sapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455557985902592
+    m_Key: saron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455879185702912
+    m_Key: shotgun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456169356042240
+    m_Key: sniper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456576635543552
+    m_Key: sword
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456928374071296
+    m_Key: tesla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60457187338788864
+    m_Key: ring
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458157779099648
+    m_Key: tommyGun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458274212978688
+    m_Key: uzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458587133222912
+    m_Key: waterStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459198591442944
+    m_Key: branch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459421191544832
+    m_Key: woodStaff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459878475538432
+    m_Key: yonca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60461138410905600
+    m_Key: yunus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60462376875630592
+    m_Key: lazerGun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64360499373056000
+    m_Key: bomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361214308950016
+    m_Key: dragonIngot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361803889680384
+    m_Key: hat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363329370628096
+    m_Key: orb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363733412126720
+    m_Key: Mantar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364200221384704
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364210518401024
+    m_Key: tribalMask
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365033218547712
+    m_Key: pusula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365955504054272
+    m_Key: crimsonHorn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366444991913984
+    m_Key: darkRing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366797317644288
+    m_Key: iceRing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367275933868032
+    m_Key: pelerin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367626200195072
+    m_Key: pokerChip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368145002045440
+    m_Key: feathers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368739490111488
+    m_Key: zar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369412189364224
+    m_Key: toothNecklace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369943301496832
+    m_Key: paskalya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64370398194737152
+    m_Key: tribalNecklace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65094076628901888
+    m_Key: baseHp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65101286578757632
+    m_Key: blowgun
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1400000769567752409
+  references:
+    version: 2
+    RefIds:
+    - rid: 1400000769567752409
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1757783133236

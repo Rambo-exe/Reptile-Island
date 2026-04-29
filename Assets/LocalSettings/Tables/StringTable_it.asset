@@ -1,0 +1,475 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StringTable_it
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: it
+  m_SharedData: {fileID: 11400000, guid: 65dec4740c3b62742aef671662d55796, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 70857695232
+    m_Localized: Occhio di Falco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 963262980096
+    m_Localized: Sigaro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1307917328384
+    m_Localized: Steroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1405556531200
+    m_Localized: Giorno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5678000414720
+    m_Localized: GIOCA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6035233480704
+    m_Localized: INPOSTAZIONI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10115779567616
+    m_Localized: Potere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10371959267328
+    m_Localized: "Velocita d\u2019attacco"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10919324327936
+    m_Localized: Gittata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11071044886528
+    m_Localized: Critico
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633886290911232
+    m_Localized: Ingegneria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634266634592256
+    m_Localized: Velocita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634433014243328
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634629764849664
+    m_Localized: Armatura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634819590660096
+    m_Localized: Schivata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634980605796352
+    m_Localized: Base HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635146217889792
+    m_Localized: Rigenerazione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635346302967808
+    m_Localized: Fortuna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635516985974784
+    m_Localized: Aura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635604256858112
+    m_Localized: Fuoco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635776378511360
+    m_Localized: Acqua
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635910856286208
+    m_Localized: Terra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636044390342656
+    m_Localized: Legno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636258828328960
+    m_Localized: Elettrico
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38801456411877376
+    m_Localized: Danno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38802175269445632
+    m_Localized: Cadenza di fuoco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39820725887082496
+    m_Localized: Danni da esplosione
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40261587771236352
+    m_Localized: Moltiplicatore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40272655981649920
+    m_Localized: Rubavita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40964698366189568
+    m_Localized: Probabilita di moltiplicatore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972126419853312
+    m_Localized: Italiano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41032409943285760
+    m_Localized: ESCI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44838454599786496
+    m_Localized: Uccidi 50 nemici per sbloccare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51670443977371648
+    m_Localized: Munizioni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52845890417893376
+    m_Localized: Cura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52846061755211776
+    m_Localized: Numero di rimbalzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52847062591643648
+    m_Localized: Portata di rimbalzo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53908859574722560
+    m_Localized: I proiettili rimbalzano verso i nemici vicini
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58604565044568064
+    m_Localized: OBIETTIVI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60426999532003328
+    m_Localized: Livello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427167778119680
+    m_Localized: Liv.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427558624337920
+    m_Localized: Giorni sopravvissuti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60428783763759104
+    m_Localized: Nuovi Obiettivi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60429914191601664
+    m_Localized: GIOCO FINITO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60430788494270464
+    m_Localized: Attacco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431473684160512
+    m_Localized: Salute
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431707013292032
+    m_Localized: Elementi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60432881116422144
+    m_Localized: Menu Principale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60434711003176960
+    m_Localized: Totem del Potere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435140931919872
+    m_Localized: Totem d'Oro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435488014770176
+    m_Localized: Totem di Sangue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60437706499596288
+    m_Localized: Totem del Fulmine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60438977705058304
+    m_Localized: Bastone Bo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440190525808640
+    m_Localized: Arco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440489906839552
+    m_Localized: Torre Cannone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441519184846848
+    m_Localized: Bot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441777918877696
+    m_Localized: Deagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441925793259520
+    m_Localized: Bastone della Terra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442466816532480
+    m_Localized: Guanto del Titano
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442801001897984
+    m_Localized: Bastone del Fulmine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60443974501048320
+    m_Localized: HVA-01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60444665974005760
+    m_Localized: Lanciafiamme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445025862066176
+    m_Localized: Lancia Ghiaccio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445751308886016
+    m_Localized: Cannone del Fuoco Infernale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446400201269248
+    m_Localized: Cannone Glaciale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446650609606656
+    m_Localized: Bastone di Fuoco
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60447058262401024
+    m_Localized: Pozione di Cura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448191173271552
+    m_Localized: Bastone della Cura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448890611212288
+    m_Localized: Cuore di Pietra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449419101904896
+    m_Localized: Amuleto della Velocita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449915883659264
+    m_Localized: Kalasnikov
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450151494492160
+    m_Localized: Asso di Quadri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450577040187392
+    m_Localized: Elmo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453802321551360
+    m_Localized: M4A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453928662376448
+    m_Localized: M60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454211203276800
+    m_Localized: MP5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454408830492672
+    m_Localized: Pistola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454658198642688
+    m_Localized: Nunchaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455078761504768
+    m_Localized: RPG-7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455338086932480
+    m_Localized: Fionda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455557985902592
+    m_Localized: Saron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455879185702912
+    m_Localized: Fucile a pompa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456169356042240
+    m_Localized: Fucile da Cecchino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456576635543552
+    m_Localized: Spada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456928374071296
+    m_Localized: Tesla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60457187338788864
+    m_Localized: "L\u2019Anello"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458157779099648
+    m_Localized: Tommy Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458274212978688
+    m_Localized: Uzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458587133222912
+    m_Localized: "Bastone d\u2019Acqua"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459198591442944
+    m_Localized: Ramo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459421191544832
+    m_Localized: Bastone di Legno
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459878475538432
+    m_Localized: Quadrifoglio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60461138410905600
+    m_Localized: Delfino
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60462376875630592
+    m_Localized: Spezzaraggio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64360499373056000
+    m_Localized: Bomba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361214308950016
+    m_Localized: Lingotto di Drago
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361803889680384
+    m_Localized: Cappello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363329370628096
+    m_Localized: Orbe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363733412126720
+    m_Localized: Fungo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364210518401024
+    m_Localized: Maschera Tribale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365033218547712
+    m_Localized: Bussola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365955504054272
+    m_Localized: Corno Cremisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366444991913984
+    m_Localized: Anello Oscuro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366797317644288
+    m_Localized: Anello di Ghiaccio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367275933868032
+    m_Localized: Mantello
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367626200195072
+    m_Localized: Fiches da poker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368145002045440
+    m_Localized: Piume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368739490111488
+    m_Localized: Dado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369412189364224
+    m_Localized: Collana di Denti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369943301496832
+    m_Localized: Pasqua
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64370398194737152
+    m_Localized: Collana Tribale
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65094076628901888
+    m_Localized: HP della Base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65101286578757632
+    m_Localized: Cerbottana
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bd6873cb5a98f47b50eb160c03f067, type: 3}
+  m_Name: Warrior
+  m_EditorClassIdentifier: 
+  characterName: Warrior
+  characterIcon: {fileID: 0}
+  characterPrefab: {fileID: 6529381643188747327, guid: cbcfc97731653984b88221d5d03db5af, type: 3}
+  animatorController: {fileID: 9100000, guid: 2a742d460fe97f64b9d987637b018a30, type: 2}
+  aura: 0
+  attackSpeed: 1
+  damage: 10
+  critChance: 50
+  moveSpeed: 10
+  maxHealth: 45
+  recovery: 0
+  range: 1
+  chance: 5
+  armor: 2
+  dodge: 50
+  engine: 5
+  fire: 0
+  water: 0
+  earth: 0
+  wood: 0
+  electric: 0
+  explosion: 0
+  baseHP: 30
+  walkSFX: {fileID: 8300000, guid: c56ac0b1b027717408bf9a26b68b0081, type: 3}
+  takeHitSFX: {fileID: 8300000, guid: 54c7438095cf56549afb4daf93301b6d, type: 3}
+  deathSFX: {fileID: 0}
+  allowedWeaponTypes: 0100000000000000020000000300000004000000
+  startingWeapons:
+  - {fileID: 11400000, guid: fd2ee3e5c85df6c49aadc04a270d9878, type: 2}
+  - {fileID: 11400000, guid: c4879f480d575324895b18fb66e9b3f0, type: 2}
+  - {fileID: 11400000, guid: bf077459c00cebf40b7a34e0e471c395, type: 2}
+  - {fileID: 11400000, guid: 32c92aba8b164604791e53bcf03da184, type: 2}

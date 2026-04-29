@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: HealthStaff
+  m_EditorClassIdentifier: 
+  weaponName: HealthStaff
+  weaponType: 0
+  weaponElement: 3
+  buffType: 5
+  rarity: 2
+  damage: 0
+  fireRate: 1.5
+  range: 10
+  bulletname: HealBullet
+  knockbackForce: 0
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0
+  basePrice: 0
+  weaponPrefab: {fileID: 7495809382791664578, guid: 7e327d0678f45a94a857aaaf9ffcfb86, type: 3}
+  shootSound: {fileID: 0}
+  weaponIcon: {fileID: 393241580694539610, guid: 8f699d117dfffdb4496106ebacbcd50a, type: 3}
+  startingIcon: {fileID: 3820814488753731220, guid: e4cfec848936c974399d73c7637d508d, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  bounceCount: 0
+  bounceRange: 0
+  healAmount: 5
+  sprite1: {fileID: -3993893639143463670, guid: b094b57c7db702044b72613e4a682f48, type: 3}
+  sprite2: {fileID: -3993893639143463670, guid: b094b57c7db702044b72613e4a682f48, type: 3}
+  sprite3: {fileID: -3993893639143463670, guid: b094b57c7db702044b72613e4a682f48, type: 3}
+  sprite4: {fileID: -3993893639143463670, guid: b094b57c7db702044b72613e4a682f48, type: 3}

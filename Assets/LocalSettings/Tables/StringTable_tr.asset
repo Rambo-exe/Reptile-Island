@@ -1,0 +1,475 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StringTable_tr
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: tr
+  m_SharedData: {fileID: 11400000, guid: 65dec4740c3b62742aef671662d55796, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 70857695232
+    m_Localized: Sahin Gozu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 963262980096
+    m_Localized: Puro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1307917328384
+    m_Localized: Steroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1405556531200
+    m_Localized: Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5678000414720
+    m_Localized: OYNA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6035233480704
+    m_Localized: AYARLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10115779567616
+    m_Localized: Guc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10371959267328
+    m_Localized: Saldiri Hizi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10919324327936
+    m_Localized: Menzil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11071044886528
+    m_Localized: Kritik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633886290911232
+    m_Localized: "M\xFChendislik"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634266634592256
+    m_Localized: Hareket Hizi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634433014243328
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634629764849664
+    m_Localized: Zirh
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634819590660096
+    m_Localized: Kacinma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634980605796352
+    m_Localized: Base HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635146217889792
+    m_Localized: Can Yenileme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635346302967808
+    m_Localized: Sans
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635516985974784
+    m_Localized: Aura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635604256858112
+    m_Localized: Ates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635776378511360
+    m_Localized: Su
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635910856286208
+    m_Localized: Toprak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636044390342656
+    m_Localized: Tahta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636258828328960
+    m_Localized: Elektrik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38801456411877376
+    m_Localized: Hasar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38802175269445632
+    m_Localized: Saldiri Hizi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39820725887082496
+    m_Localized: "Patlama Hasar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40261587771236352
+    m_Localized: Carpan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40272655981649920
+    m_Localized: Can calma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40964698366189568
+    m_Localized: Katlanma ihtimali
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972126419853312
+    m_Localized: Turkce
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41032409943285760
+    m_Localized: CIKIS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44838454599786496
+    m_Localized: "Kilidi a\xE7mak i\xE7in 50 d\xFC\u015Fman \xF6ld\xFCr"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51670443977371648
+    m_Localized: Cephane
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52845890417893376
+    m_Localized: Iyilestirme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52846061755211776
+    m_Localized: Sekme sayisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52847062591643648
+    m_Localized: Sekme Menzili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53908859574722560
+    m_Localized: Mermiler yakindaki dusmanlara seker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58604565044568064
+    m_Localized: BASARIMLAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60426999532003328
+    m_Localized: Seviye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427167778119680
+    m_Localized: Sv.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427558624337920
+    m_Localized: Hayatta kalinan gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60428783763759104
+    m_Localized: Yeni Basarimlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60429914191601664
+    m_Localized: Oyun Bitti !!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60430788494270464
+    m_Localized: Saldiri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431473684160512
+    m_Localized: Can
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431707013292032
+    m_Localized: Elementler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60432881116422144
+    m_Localized: Ana Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60434711003176960
+    m_Localized: Guc Totemi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435140931919872
+    m_Localized: Altin Totemi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435488014770176
+    m_Localized: Kan Totemi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60437706499596288
+    m_Localized: Yildirim Totemi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60438977705058304
+    m_Localized: Bo Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440190525808640
+    m_Localized: Yay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440489906839552
+    m_Localized: Top Kulesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441519184846848
+    m_Localized: Botlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441777918877696
+    m_Localized: Deagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441925793259520
+    m_Localized: Toprak Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442466816532480
+    m_Localized: Titan Eldiveni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442801001897984
+    m_Localized: Yildirim Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60443974501048320
+    m_Localized: HVA-01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60444665974005760
+    m_Localized: Alev Firlatici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445025862066176
+    m_Localized: Buzul Firlatici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445751308886016
+    m_Localized: Cehennem Topu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446400201269248
+    m_Localized: Buzul Topu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446650609606656
+    m_Localized: Ates Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60447058262401024
+    m_Localized: Can Iksiri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448191173271552
+    m_Localized: Sifa Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448890611212288
+    m_Localized: Tastan Kalp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449419101904896
+    m_Localized: Hiz Kolyesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449915883659264
+    m_Localized: Kalasnikov
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450151494492160
+    m_Localized: Karo As
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450577040187392
+    m_Localized: Migfer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453802321551360
+    m_Localized: M4A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453928662376448
+    m_Localized: M60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454211203276800
+    m_Localized: MP5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454408830492672
+    m_Localized: Tabanca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454658198642688
+    m_Localized: Nunchaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455078761504768
+    m_Localized: RPG-7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455338086932480
+    m_Localized: Sapan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455557985902592
+    m_Localized: Saron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455879185702912
+    m_Localized: "Pompali T\xFCfek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456169356042240
+    m_Localized: Sniper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456576635543552
+    m_Localized: Kilic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456928374071296
+    m_Localized: Tesla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60457187338788864
+    m_Localized: Yuzuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458157779099648
+    m_Localized: Tommy Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458274212978688
+    m_Localized: Uzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458587133222912
+    m_Localized: Su Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459198591442944
+    m_Localized: Dal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459421191544832
+    m_Localized: Tahta Asasi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459878475538432
+    m_Localized: Yonca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60461138410905600
+    m_Localized: Yunus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60462376875630592
+    m_Localized: Isin Kirici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64360499373056000
+    m_Localized: Bomba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361214308950016
+    m_Localized: Ejder Kulcesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361803889680384
+    m_Localized: Sapka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363329370628096
+    m_Localized: Kure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363733412126720
+    m_Localized: Mantar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364210518401024
+    m_Localized: Kabile Maskesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365033218547712
+    m_Localized: Pusula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365955504054272
+    m_Localized: Kizil Boynuz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366444991913984
+    m_Localized: "Karanl\u0131k Yuzuk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366797317644288
+    m_Localized: Buzdan Yuzuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367275933868032
+    m_Localized: Pelerin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367626200195072
+    m_Localized: Poker Fisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368145002045440
+    m_Localized: Tuyler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368739490111488
+    m_Localized: Zar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369412189364224
+    m_Localized: Dis Kolyesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369943301496832
+    m_Localized: Paskalya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64370398194737152
+    m_Localized: Kabile Kolyesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65094076628901888
+    m_Localized: Us cani
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65101286578757632
+    m_Localized: Tuftuf
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

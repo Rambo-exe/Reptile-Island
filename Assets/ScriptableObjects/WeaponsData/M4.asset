@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: M4
+  m_EditorClassIdentifier: 
+  weaponName: M4
+  hasDescriptionKey: 0
+  destcriptionKey: 0
+  weaponType: 1
+  weaponElement: 0
+  buffType: 0
+  rarity: 0
+  damage: 8
+  fireRate: 0.1
+  range: 10
+  bulletname: Bullet
+  knockbackForce: 1
+  maxAmmo: 4
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0.5
+  basePrice: 15
+  weaponPrefab: {fileID: 367189789674103507, guid: c19497808f81f8d41b3959aeae582fcb, type: 3}
+  shootSound: {fileID: 8300000, guid: bda5590fe419c4247b9d490615c0b516, type: 3}
+  weaponIcon: {fileID: 7412049842499564523, guid: 6562519e1f90b0b4a95349201252a103, type: 3}
+  startingIcon: {fileID: 723342150307620720, guid: da03249a16fc307499d1bb273b709003, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 2
+  pierceFalloff: 0.5
+  visualName: 
+  bounceCount: 0
+  bounceRange: 0
+  healAmount: 0
+  sprite1: {fileID: 4447790416899787764, guid: 6f84aedbaf2e1bf44a6b6dcc9a51e65d, type: 3}
+  sprite2: {fileID: -731855851285918108, guid: 6f84aedbaf2e1bf44a6b6dcc9a51e65d, type: 3}
+  sprite3: {fileID: 8202467042575864566, guid: 6f84aedbaf2e1bf44a6b6dcc9a51e65d, type: 3}
+  sprite4: {fileID: -2001917336357566025, guid: 6f84aedbaf2e1bf44a6b6dcc9a51e65d, type: 3}

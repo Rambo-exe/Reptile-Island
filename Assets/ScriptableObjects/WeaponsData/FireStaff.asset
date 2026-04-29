@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: FireStaff
+  m_EditorClassIdentifier: 
+  weaponName: FireStaff
+  hasDescriptionKey: 0
+  destcriptionKey: 0
+  weaponType: 1
+  weaponElement: 1
+  buffType: 0
+  rarity: 1
+  damage: 4
+  fireRate: 1.2
+  range: 8
+  bulletname: FireBullet
+  knockbackForce: 0
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0
+  basePrice: 12
+  weaponPrefab: {fileID: 8247108894740689451, guid: e5a56100a09b70f428f2c15eaced4a53, type: 3}
+  shootSound: {fileID: 8300000, guid: 0190e8fc50826014cb6ee6e2a092b749, type: 3}
+  weaponIcon: {fileID: 1385307895328219223, guid: 0d7d97eec264f4645bdaf0424fa6f1b5, type: 3}
+  startingIcon: {fileID: 6211005106352387667, guid: 5366e8b679a40da43af77064b2be4671, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  bounceCount: 0
+  bounceRange: 0
+  healAmount: 0
+  sprite1: {fileID: -3629646287875601937, guid: 701a5f2b2973f214da1bf6854feeaa7d, type: 3}
+  sprite2: {fileID: -3629646287875601937, guid: 701a5f2b2973f214da1bf6854feeaa7d, type: 3}
+  sprite3: {fileID: -3629646287875601937, guid: 701a5f2b2973f214da1bf6854feeaa7d, type: 3}
+  sprite4: {fileID: -3629646287875601937, guid: 701a5f2b2973f214da1bf6854feeaa7d, type: 3}

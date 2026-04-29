@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922a5c85212a99042ae724e20c789cc2, type: 3}
+  m_Name: Sapan
+  m_EditorClassIdentifier: 
+  displayName: Sapan
+  icon: {fileID: 0}
+  prefab: {fileID: 5892777718000079795, guid: f02bd873f5cd2f64fb7ffef0dfcd4403, type: 3}
+  uiDisplayPrefab: {fileID: 8823391012416856278, guid: 3ab43611a58e5cb459fcdda069a01968, type: 3}
+  basePrice: 0
+  element: 3
+  buffType: 0
+  buildingType: 0
+  rarity: 1
+  description: 
+  bulletname: Rock
+  baseHealth: 100
+  damage: 10
+  attackRange: 25
+  fireRate: 1
+  knockbackForce: 10
+  range: 25
+  pierceCount: 0
+  pierceFalloff: 0
+  soulCharge: 0
+  healthRegen: 0
+  attackBuff: 0
+  speedBuff: 0
+  fireRateBuff: 0
+  healtStealBuff: 0
+  coinDoubleVal: 0
+  coinDoubleChance: 0
+  healthMultiplier: 10
+  damageMultiplier: 2
+  attackRangeMultiplier: 0.3
+  fireRateMultiplier: 0.01
+  knockbackForceMultiplier: 0
+  rangeMultiplier: 0.3
+  shootSound: 

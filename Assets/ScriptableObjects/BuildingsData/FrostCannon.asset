@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 922a5c85212a99042ae724e20c789cc2, type: 3}
+  m_Name: FrostCannon
+  m_EditorClassIdentifier: 
+  displayName: Frost Cannon
+  icon: {fileID: 0}
+  prefab: {fileID: 3394425359418105585, guid: a246651ba6298a84baa88e57926281ce, type: 3}
+  uiDisplayPrefab: {fileID: 704419248363627098, guid: 8da872bf3d68fcb46898619fd4c75004, type: 3}
+  basePrice: 15
+  element: 2
+  buffType: 0
+  buildingType: 0
+  rarity: 1
+  description: 
+  bulletname: SnowBall
+  baseHealth: 150
+  damage: 8
+  attackRange: 15
+  fireRate: 0.8
+  knockbackForce: 3
+  range: 15
+  pierceCount: 0
+  pierceFalloff: 0
+  soulCharge: 0
+  healthRegen: 0
+  attackBuff: 0
+  speedBuff: 0
+  fireRateBuff: 0
+  healtStealBuff: 0
+  coinDoubleVal: 0
+  coinDoubleChance: 0
+  healthMultiplier: 10
+  damageMultiplier: 2
+  attackRangeMultiplier: 0.3
+  fireRateMultiplier: 0.01
+  knockbackForceMultiplier: 0
+  rangeMultiplier: 1
+  shootSound: 

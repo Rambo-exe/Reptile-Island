@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: IceWeapon
+  m_EditorClassIdentifier: 
+  weaponName: IceWeapon
+  weaponType: 4
+  weaponElement: 2
+  buffType: 0
+  rarity: 2
+  damage: 12
+  fireRate: 1.5
+  range: 8
+  bulletname: SnowBall
+  knockbackForce: 1
+  maxAmmo: 0
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 0
+  basePrice: 0
+  weaponPrefab: {fileID: 7231976789615577917, guid: c41550771e05176448a8c925d77b705a, type: 3}
+  shootSound: {fileID: 8300000, guid: d95fce3739386d14f98262b9b901d0c3, type: 3}
+  weaponIcon: {fileID: 1888315061164977485, guid: 6d6663f96250b074396475772b71a5da, type: 3}
+  startingIcon: {fileID: 7999808535602290785, guid: d46dc81783bb08841be0405e9df04045, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.03
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  sprite1: {fileID: 529011656, guid: d04451e20f4e88349a708e4a952c0d9a, type: 3}
+  sprite2: {fileID: 171249804, guid: d04451e20f4e88349a708e4a952c0d9a, type: 3}
+  sprite3: {fileID: 1734930059, guid: d04451e20f4e88349a708e4a952c0d9a, type: 3}
+  sprite4: {fileID: -578194477, guid: d04451e20f4e88349a708e4a952c0d9a, type: 3}

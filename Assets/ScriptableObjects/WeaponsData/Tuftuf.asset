@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: Tuftuf
+  m_EditorClassIdentifier: 
+  weaponName: Tuftuf
+  weaponType: 1
+  weaponElement: 3
+  buffType: 0
+  rarity: 1
+  damage: 15
+  fireRate: 1.5
+  range: 9
+  bulletname: Ok
+  knockbackForce: 0
+  maxAmmo: 80
+  maxAmmoLevelmultiplier: 0
+  reloadTime: 1.5
+  basePrice: 10
+  weaponPrefab: {fileID: 1850407256330960431, guid: 2fa5af98c3a4174489f4deca10018000, type: 3}
+  shootSound: {fileID: 8300000, guid: 0190e8fc50826014cb6ee6e2a092b749, type: 3}
+  weaponIcon: {fileID: 5530842527766092633, guid: 1cf2f8907367ce54490ac459020b8d0a, type: 3}
+  startingIcon: {fileID: 2275585264498359908, guid: 63e1a30fb5afce641b7b572b27ae8b83, type: 3}
+  levelDamageMultipler: 2
+  levelFireRateMultipler: 0.01
+  pierceCount: 1
+  pierceFalloff: 0.5
+  visualName: 
+  sprite1: {fileID: 4582661141443979477, guid: 43a84bdf26921734bb1e5ddc54b0bfce, type: 3}
+  sprite2: {fileID: -6952398624260119482, guid: 43a84bdf26921734bb1e5ddc54b0bfce, type: 3}
+  sprite3: {fileID: -6499471518716045425, guid: 43a84bdf26921734bb1e5ddc54b0bfce, type: 3}
+  sprite4: {fileID: 2567202199715010351, guid: 43a84bdf26921734bb1e5ddc54b0bfce, type: 3}

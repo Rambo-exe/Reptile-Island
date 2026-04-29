@@ -1,0 +1,475 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: StringTable_fr
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: fr
+  m_SharedData: {fileID: 11400000, guid: 65dec4740c3b62742aef671662d55796, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 70857695232
+    m_Localized: Oeil de faucon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 963262980096
+    m_Localized: Cigare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1307917328384
+    m_Localized: Steroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1405556531200
+    m_Localized: Jour
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5678000414720
+    m_Localized: JOUER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6035233480704
+    m_Localized: PARAMETRES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10115779567616
+    m_Localized: Puissance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10371959267328
+    m_Localized: "Vitesse d\u2019attaque"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10919324327936
+    m_Localized: Portee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11071044886528
+    m_Localized: Critique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 633886290911232
+    m_Localized: Ingenierie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634266634592256
+    m_Localized: Vitesse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634433014243328
+    m_Localized: Max HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634629764849664
+    m_Localized: Armure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634819590660096
+    m_Localized: Esquive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 634980605796352
+    m_Localized: Base HP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635146217889792
+    m_Localized: Regeneration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635346302967808
+    m_Localized: Chance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635516985974784
+    m_Localized: Aura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635604256858112
+    m_Localized: Feu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635776378511360
+    m_Localized: Eau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 635910856286208
+    m_Localized: Terre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636044390342656
+    m_Localized: Bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 636258828328960
+    m_Localized: Electrique
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38801456411877376
+    m_Localized: Degats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38802175269445632
+    m_Localized: Cadence de tir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39820725887082496
+    m_Localized: Degats d'explosion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40261587771236352
+    m_Localized: Multiplicateur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40272655981649920
+    m_Localized: Vol de vie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40964698366189568
+    m_Localized: Chance de multiplicateur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40972126419853312
+    m_Localized: Francais
+    m_Metadata:
+      m_Items: []
+  - m_Id: 41032409943285760
+    m_Localized: QUITTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 44838454599786496
+    m_Localized: Eliminez 50 ennemis pour debloquer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 51670443977371648
+    m_Localized: Munitions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52845890417893376
+    m_Localized: Soin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52846061755211776
+    m_Localized: Nombre de ricochets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 52847062591643648
+    m_Localized: Portee de ricochet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53908859574722560
+    m_Localized: Les balles rebondissent vers les ennemis proches
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58604565044568064
+    m_Localized: SUCCES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60426999532003328
+    m_Localized: Niveau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427167778119680
+    m_Localized: Niv.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60427558624337920
+    m_Localized: Jours survecus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60428783763759104
+    m_Localized: Nouveaux Succes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60429914191601664
+    m_Localized: PARTIE TERMINEE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60430788494270464
+    m_Localized: Attaque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431473684160512
+    m_Localized: Sante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60431707013292032
+    m_Localized: Elements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60432881116422144
+    m_Localized: Menu Principal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60434711003176960
+    m_Localized: Totem de Puissance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435140931919872
+    m_Localized: Totem d'Or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60435488014770176
+    m_Localized: Totem de Sang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60437706499596288
+    m_Localized: Totem de Foudre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60438977705058304
+    m_Localized: Baton Bo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440190525808640
+    m_Localized: Arc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60440489906839552
+    m_Localized: Tour de Canon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441519184846848
+    m_Localized: Bots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441777918877696
+    m_Localized: Deagle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60441925793259520
+    m_Localized: Baton de Terre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442466816532480
+    m_Localized: Gantelet du Titan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60442801001897984
+    m_Localized: Baton de Foudre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60443974501048320
+    m_Localized: HVA-01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60444665974005760
+    m_Localized: Lance-Flammes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445025862066176
+    m_Localized: Lance-Glacier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60445751308886016
+    m_Localized: Canon de Feu Infernal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446400201269248
+    m_Localized: Canon Glaciaire
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60446650609606656
+    m_Localized: Baton de Feu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60447058262401024
+    m_Localized: Potion de Soin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448191173271552
+    m_Localized: Baton de Soin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60448890611212288
+    m_Localized: Coeur de Pierre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449419101904896
+    m_Localized: Amulette de Vitesse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60449915883659264
+    m_Localized: Kalasnikov
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450151494492160
+    m_Localized: As de Carreau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60450577040187392
+    m_Localized: Casque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453802321551360
+    m_Localized: M4A1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60453928662376448
+    m_Localized: M60
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454211203276800
+    m_Localized: MP5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454408830492672
+    m_Localized: Pistolet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60454658198642688
+    m_Localized: Nunchaku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455078761504768
+    m_Localized: RPG-7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455338086932480
+    m_Localized: Lance-pierre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455557985902592
+    m_Localized: Saron
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60455879185702912
+    m_Localized: Fusil a pompe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456169356042240
+    m_Localized: Fusil de Sniper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456576635543552
+    m_Localized: Epee
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60456928374071296
+    m_Localized: Tesla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60457187338788864
+    m_Localized: "L\u2019Anneau"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458157779099648
+    m_Localized: Tommy Gun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458274212978688
+    m_Localized: Uzi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60458587133222912
+    m_Localized: "Baton d\u2019Eau"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459198591442944
+    m_Localized: Branche
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459421191544832
+    m_Localized: Baton de Bois
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60459878475538432
+    m_Localized: Trefle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60461138410905600
+    m_Localized: Dauphin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 60462376875630592
+    m_Localized: Briseur de Rayon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64360499373056000
+    m_Localized: Bombe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361214308950016
+    m_Localized: Lingot de Dragon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64361803889680384
+    m_Localized: Chapeau
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363329370628096
+    m_Localized: Orbe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64363733412126720
+    m_Localized: Champignon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64364210518401024
+    m_Localized: Masque Tribal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365033218547712
+    m_Localized: Boussole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64365955504054272
+    m_Localized: Corne Cramoisie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366444991913984
+    m_Localized: Anneau Sombre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64366797317644288
+    m_Localized: Anneau de Glace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367275933868032
+    m_Localized: Cape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64367626200195072
+    m_Localized: Jeton de poker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368145002045440
+    m_Localized: Plumes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64368739490111488
+    m_Localized: De
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369412189364224
+    m_Localized: Collier de Dents
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64369943301496832
+    m_Localized: Paques
+    m_Metadata:
+      m_Items: []
+  - m_Id: 64370398194737152
+    m_Localized: Collier Tribal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65094076628901888
+    m_Localized: PV de la Base
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65101286578757632
+    m_Localized: Sarbacane
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

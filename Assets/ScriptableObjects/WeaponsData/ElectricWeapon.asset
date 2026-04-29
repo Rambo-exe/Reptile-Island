@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c25a9ee29337784ca9e4366b96522ba, type: 3}
+  m_Name: ElectricWeapon
+  m_EditorClassIdentifier: 
+  weaponName: ElectricWeapon
+  hasDescriptionKey: 1
+  destcriptionKey: 1
+  weaponType: 1
+  weaponElement: 4
+  buffType: 8
+  rarity: 1
+  damage: 8
+  fireRate: 0.5
+  range: 8
+  bulletname: ElektrikBullet
+  knockbackForce: 0
+  maxAmmo: 25
+  maxAmmoLevelmultiplier: 2
+  reloadTime: 1.3
+  basePrice: 0
+  weaponPrefab: {fileID: 7660593532606472477, guid: 982ae1c20d0538342bba26df127916f2, type: 3}
+  shootSound: {fileID: 8300000, guid: 0190e8fc50826014cb6ee6e2a092b749, type: 3}
+  weaponIcon: {fileID: 8026158972163678281, guid: dcb084ed5c23be64e908d619bf1a94b5, type: 3}
+  startingIcon: {fileID: 4353166033198211607, guid: e51412ed46870214193b72c9d6ef7985, type: 3}
+  levelDamageMultipler: 1
+  levelFireRateMultipler: 0.01
+  pierceCount: 0
+  pierceFalloff: 0
+  visualName: 
+  bounceCount: 3
+  bounceRange: 4
+  healAmount: 0
+  sprite1: {fileID: 4165575495834163365, guid: 35b713aafa36e0049ab0ff9242780fe1, type: 3}
+  sprite2: {fileID: -6107485992762206447, guid: 35b713aafa36e0049ab0ff9242780fe1, type: 3}
+  sprite3: {fileID: 1392643191054737230, guid: 35b713aafa36e0049ab0ff9242780fe1, type: 3}
+  sprite4: {fileID: 8199948478909277096, guid: 35b713aafa36e0049ab0ff9242780fe1, type: 3}

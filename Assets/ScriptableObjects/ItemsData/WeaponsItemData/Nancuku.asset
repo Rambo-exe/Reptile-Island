@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: Nancuku
+  m_EditorClassIdentifier: 
+  itemID: nancuku
+  itemName: Nancuku
+  description: 
+  basePrice: 14
+  itemType: 1
+  rarity: 1
+  prefabToGive: {fileID: 2705574755634795238, guid: 85f3ed7149e304141a0fdbfe0d8ccb31, type: 3}
+  weaponData: {fileID: 11400000, guid: 506dd024ffd68ad489e1eb1991388456, type: 2}
+  buildingData: {fileID: 0}
+  uiCardPrefab: {fileID: 8338821370098835887, guid: f16cd91920843a74296f85f094a92ed9, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
+  fireBonus: 0
+  waterBonus: 0
+  earthBonus: 0
+  woodBonus: 0
+  electricBonus: 0

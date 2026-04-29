@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bd6873cb5a98f47b50eb160c03f067, type: 3}
+  m_Name: MafiaGuy
+  m_EditorClassIdentifier: 
+  characterName: Mafia
+  characterIcon: {fileID: -4313555851069703496, guid: 77ba0e21fe62d59478c932ae48369475, type: 3}
+  characterPrefab: {fileID: 5535597950553122901, guid: 9ccfed89ab322654591f6ffa8f9151fb, type: 3}
+  animatorController: {fileID: 9100000, guid: 10cd798b6f5b3574f90373a3190124c4, type: 2}
+  aura: 20
+  attackSpeed: 0
+  damage: 50
+  critChance: 50
+  moveSpeed: 10
+  maxHealth: 30
+  recovery: 5
+  range: 0
+  chance: 50
+  armor: 1
+  dodge: 70
+  engine: 15
+  fire: 0
+  water: 0
+  earth: 0
+  wood: 0
+  electric: 0
+  explosion: 0
+  baseHP: 30
+  walkSFX: {fileID: 8300000, guid: c56ac0b1b027717408bf9a26b68b0081, type: 3}
+  takeHitSFX: {fileID: 8300000, guid: 54c7438095cf56549afb4daf93301b6d, type: 3}
+  deathSFX: {fileID: 0}
+  allowedWeaponTypes: 0000000001000000020000000000000004000000
+  startingWeapons:
+  - {fileID: 11400000, guid: bca71c51db5e30741b72874ffded8b3c, type: 2}
+  - {fileID: 11400000, guid: c4879f480d575324895b18fb66e9b3f0, type: 2}
+  - {fileID: 11400000, guid: 05f460406c0fae248a00762cfb9c8272, type: 2}

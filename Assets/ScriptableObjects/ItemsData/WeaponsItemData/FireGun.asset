@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8471f6972008a6a429e4fbd9e7c66592, type: 3}
+  m_Name: FireGun
+  m_EditorClassIdentifier: 
+  itemID: fireGun
+  itemName: Fire Gun
+  description: 
+  basePrice: 15
+  itemType: 1
+  rarity: 2
+  prefabToGive: {fileID: 4005050914567488286, guid: b166c30488e418f4a9f10e6b2ba2b1f3, type: 3}
+  weaponData: {fileID: 11400000, guid: cb96440d2e70e01428d61f30e4bb8000, type: 2}
+  uiCardPrefab: {fileID: 8251732901724085750, guid: 1a295456490341c49b772be2c3dfed0a, type: 3}
+  isUnlockableByAchievement: 0
+  requiredAchievementId: 
+  damageBonus: 0
+  critChanceBonus: 0
+  moveSpeedBonus: 0
+  maxHealthBonus: 0
+  attackSpeedBonus: 0
+  armorBonus: 0
+  dodgeBonus: 0
+  auraBonus: 0
+  recoveryBonus: 0
+  rangeBonus: 0
+  chanceBonus: 0
+  powerBonus: 0
+  engineBonus: 0
